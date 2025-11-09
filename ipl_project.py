@@ -1,9 +1,5 @@
 import streamlit as st
 import pandas as pd
-import numpy as np
-import plotly.express as px
-import plotly.graph_objects as go
-
 data=pd.read_csv('dataset/data.csv')
 match=pd.read_csv('dataset/match.csv')
 data=data.merge(match,left_on='match_id',right_on='id')
